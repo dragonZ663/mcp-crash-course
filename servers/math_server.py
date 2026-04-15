@@ -9,6 +9,7 @@ def add(a: int, b: int) -> int:
     return a + b
 
 
+@mcp.tool()
 def mulitple(a: int, b: int) -> int:
     """Multiply two numbers"""
     return a * b
